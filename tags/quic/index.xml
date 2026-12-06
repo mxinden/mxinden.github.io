@@ -6,8 +6,17 @@
     <description>Recent content in Quic on Max Inden</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 17 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://max-inden.de/tags/quic/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Talk &#34;Save a round trip: optimizing for IETF&#39;s Happy Eyeballs v3&#34; @performance.now()</title>
+      <link>https://max-inden.de/talks/save-a-round-trip-performance-now-2026/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://max-inden.de/talks/save-a-round-trip-performance-now-2026/</guid>
+      <description>&lt;p&gt;I gave a talk at &lt;a href=&#34;https://perfnow.nl/&#34;&gt;performance.now() 2026&lt;/a&gt; in Amsterdam.&lt;/p&gt;
+&lt;p&gt;Newer web protocols save round trips. TLS 1.3 cut one from the handshake, QUIC folds the transport and TLS handshakes into a single one, and QUIC 0-RTT sends the request in the very first packet. Yet rolling out a new protocol is hard: antivirus software, VPNs and the odd UDP-blocking network break HTTP/3.&lt;/p&gt;
+&lt;p&gt;Happy Eyeballs v3, which the IETF is standardizing, makes the rollout safe. The browser races its options (IPv4 or IPv6, QUIC or TCP) and keeps whichever connects first. In a Firefox Release experiment it raised the share of page loads over HTTP/3 from 20.1% to 25.6% and made first contentful paint faster at every percentile.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Slides from the HTTP Workshop 2026</title>
       <link>https://max-inden.de/talks/http-workshop-2026-slides/</link>
